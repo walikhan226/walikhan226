@@ -1,6 +1,6 @@
 # Hi, I'm Wali 👋
 
-**Software engineer** in Karachi, Pakistan: currently at **servicePath**. I build web, mobile and backend software end to end, from database to UI to deployment.
+**Software engineer** in Karachi, Pakistan:. I build web, mobile and backend software end to end, from database to UI to deployment.
 
 - 💼 Work: .NET / C# backends and APIs, full-stack web (TypeScript, Next.js, Node.js), mobile apps (Flutter, Kotlin)
 - 📱 Shipped 15+ apps to Google Play and the App Store for clients in Pakistan, the UAE, Europe and the US
